@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raúl | Ingeniería Biomédica & Tecnología</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #09090b;
+      color: #f4f4f5;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Animación suave de entrada */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Fondo de cuadrícula tecnológica sutil */
+    .bg-grid {
+      background-size: 40px 40px;
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+  </style>
+</head>
+<body class="bg-grid antialiased selection:bg-red-600 selection:text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-mono font-bold text-lg tracking-tight text-white">
+        <span class="text-red-500">&lt;</span>raulybg<span class="text-red-500">/&gt;</span>
+      </a>
+      <div class="hidden sm:flex space-x-8 text-sm font-medium text-zinc-400">
+        <a href="#proyectos" class="hover:text-white transition">Proyectos</a>
+        <a href="#voluntariado" class="hover:text-white transition">Voluntariado</a>
+        <a href="#habilidades" class="hover:text-white transition">Habilidades</a>
+        <a href="#contacto" class="hover:text-red-400 transition">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Portada (Hero) -->
+  <section class="min-h-screen flex items-center pt-16 px-6 relative overflow-hidden">
+    <!-- Brillo rojo sutil de fondo -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-red-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto w-full fade-up visible">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-mono text-red-400 mb-6">
+        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+        Guadalajara, Jalisco • Ingeniería Biomédica (UAG)
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
+        Hardware médico, <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-rose-400">inteligencia artificial</span> y salud accesible.
+      </h1>
+
+      <p class="text-zinc-400 text-lg sm:text-xl max-w-2xl leading-relaxed mb-10">
+        Desarrollo prototipos biomédicos con microcontroladores, plataformas web con IA para pacientes y proyectos de impacto social en salud pública.
+      </p>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#proyectos" class="px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition shadow-lg shadow-red-600/20 active:scale-95">
+          Ver Proyectos
+        </a>
+        <a href="#voluntariado" class="px-6 py-3.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-semibold text-sm transition active:scale-95">
+          Iniciativa de Voluntariado
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Proyectos Destacados -->
+  <section id="proyectos" class="py-24 px-6 border-t border-zinc-900">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-14 fade-up">
+        <p class="font-mono text-xs text-red-500 uppercase tracking-widest mb-2">// Portafolio Técnico</p>
+        <h2 class="text-3xl font-bold text-white">Proyectos Destacados</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        
+        <!-- Proyecto 1: MediClara -->
+        <div class="fade-up group bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 rounded-2xl p-6 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">IA & Salud Digital</span>
+              <span class="text-xs font-mono text-zinc-500">En producción</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">MediClara</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Aplicación web (PWA) que traduce recetas médicas, órdenes de laboratorio y resultados clínicos a lenguaje sencillo mediante IA, cotiza precios reales en farmacias y laboratorios de México y genera guías PDF y calendarios (.ics).
+            </p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-2 mb-5 font-mono text-[11px] text-zinc-400">
+              <span class="bg-zinc-800 px-2 py-1 rounded">FastAPI</span>
+              <span class="bg-zinc-800 px-2 py-1 rounded">Gemini AI</span>
+              <span class="bg-zinc-800 px-2 py-1 rounded">Tavily API</span>
+              <span class="bg-zinc-800 px-2 py-1 rounded">PWA</span>
+            </div>
+            <a href="https://github.com/raulybg/mediclara-web" target="_blank" class="inline-flex items-center text-sm font-semibold text-red-400 hover:text-red-300 transition">
+              Ver repositorio en GitHub →
+            </a>
+          </div>
+        </div>
+
+        <!-- Proyecto 2: CENTINELA -->
+        <div class="fade-up group bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 rounded-2xl p-6 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">Salud Pública</span>
+              <span class="text-xs font-mono text-zinc-500">En desarrollo</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">CENTINELA</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Plataforma de inteligencia territorial y vigilancia epidemiológica para Jalisco y México. Integra mapas de riesgo, reporte ciudadano anónimo, variables climáticas y datos abiertos para prevención sanitaria.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-[11px] text-zinc-400">
+            <span class="bg-zinc-800 px-2 py-1 rounded">Datos Abiertos</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">Epidemiología</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">Next.js / Leaflet</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 3: Robot de RCP -->
+        <div class="fade-up group bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 rounded-2xl p-6 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">Hardware Biomédico</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">Robot de RCP Accesible</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Prototipo automatizado de reanimación cardiopulmonar con actuador lineal, retroalimentación visual en pantalla circular RGB, guía de audio MP3 y control de ritmo cardíaco alineado a normativas de emergencia.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-[11px] text-zinc-400">
+            <span class="bg-zinc-800 px-2 py-1 rounded">Arduino UNO Q</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">C / C++</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">Actuadores</span>
+          </div>
+        </div>
+
+        <!-- Proyecto 4: Mascota Biomédica & Hidrogel -->
+        <div class="fade-up group bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 rounded-2xl p-6 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">IoT & Biomateriales</span>
+              <span class="text-xs font-mono text-emerald-400">🏆 1er Lugar Química</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">Mascota ESP32 & Hidrogeles</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Asistente interactivo impreso en 3D con sensor de pulso (PPG) y rastreo GPS/SIM para cuidado pediátrico/geriátrico, además de desarrollo de apósitos de hidrogel de alginato sensibles al pH (1er lugar universitario).
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-[11px] text-zinc-400">
+            <span class="bg-zinc-800 px-2 py-1 rounded">ESP32</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">Sensores PPG</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">Biomateriales</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Iniciativa de Voluntariado -->
+  <section id="voluntariado" class="py-24 px-6 border-t border-zinc-900 bg-zinc-950/50">
+    <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="fade-up">
+        <p class="font-mono text-xs text-red-500 uppercase tracking-widest mb-2">// Impacto Social</p>
+        <h2 class="text-3xl font-bold text-white mb-4">Voluntariado en Ingeniería Biomédica</h2>
+        <p class="text-zinc-400 text-sm leading-relaxed mb-4">
+          Busco colaborar con clínicas comunitarias, brigadas de salud o proyectos sociales en Guadalajara y Zapopan aportando soporte técnico, mantenimiento preventivo básico de equipos médicos y desarrollo de herramientas digitales gratuitas.
+        </p>
+        <ul class="space-y-2 text-sm text-zinc-300">
+          <li class="flex items-center gap-2"><span class="text-red-500">▸</span> Revisión y reparación electrónica / microsoldadura</li>
+          <li class="flex items-center gap-2"><span class="text-red-500">▸</span> Digitalización de procesos para pacientes</li>
+          <li class="flex items-center gap-2"><span class="text-red-500">▸</span> Talleres básicos de tecnología médica</li>
+        </ul>
+      </div>
+
+      <!-- Formulario conectado a Formspree -->
+      <form action="https://formspree.io/f/TU_ID_DE_FORMSPREE" method="POST" class="fade-up bg-zinc-900 border border-zinc-800 p-6 rounded-2xl space-y-4">
+        <h3 class="font-bold text-white text-lg">¿Colaboramos?</h3>
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1">Nombre o Institución</label>
+          <input type="text" name="name" required class="w-full bg-zinc-950 border border-zinc-800 focus:border-red-500 rounded-lg px-3 py-2 text-sm text-white outline-none transition">
+        </div>
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1">Correo electrónico</label>
+          <input type="email" name="email" required class="w-full bg-zinc-950 border border-zinc-800 focus:border-red-500 rounded-lg px-3 py-2 text-sm text-white outline-none transition">
+        </div>
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1">Mensaje o propuesta</label>
+          <textarea name="message" rows="3" required class="w-full bg-zinc-950 border border-zinc-800 focus:border-red-500 rounded-lg px-3 py-2 text-sm text-white outline-none transition"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 rounded-lg text-sm transition active:scale-95">
+          Enviar mensaje
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 4. Habilidades y Contacto -->
+  <section id="habilidades" class="py-20 px-6 border-t border-zinc-900">
+    <div class="max-w-5xl mx-auto text-center fade-up">
+      <p class="font-mono text-xs text-red-500 uppercase tracking-widest mb-2">// Stack & Especialidades</p>
+      <h2 class="text-2xl font-bold text-white mb-8">Herramientas que domino</h2>
+      <div class="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto font-mono text-xs">
+        <span class="px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-300">C / C++ (PlatformIO)</span>
+        <span class="px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-300">Python & FastAPI</span>
+        <span class="px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-300">ESP32 & Arduino</span>
+        <span class="px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-300">Microsoldadura & Reparación</span>
+        <span class="px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-300">HTML / Tailwind CSS</span>
+        <span class="px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-300">Git & Despliegue Cloud</span>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto" class="border-t border-zinc-900 py-10 px-6 text-center">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-xs text-zinc-500 font-mono">Raúl • Ingeniería Biomédica • Guadalajara, MX</p>
+      <div class="flex gap-6 text-sm font-medium">
+        <a href="https://github.com/raulybg" target="_blank" class="text-zinc-400 hover:text-red-400 transition">GitHub</a>
+        <a href="mailto:raulybg2007@gmail.com" class="text-zinc-400 hover:text-red-400 transition">Correo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script de animaciones suaves al hacer scroll -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
